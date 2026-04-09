@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;700&display=swap');
+
+/* Global Backgrounds */
+.stApp {
+    background-color: #141414;
+}
+
+/* Sidebar Styling */
+section[data-testid="stSidebar"] {
+    background-color: #000000 !important;
+    border-right: 1px solid #1f1f1f;
+}
+
+section[data-testid="stSidebar"] .stMarkdown div p {
+    color: #b3b3b3 !important;
+    font-size: 0.95rem;
+}
+
+/* Centered Hero Section */
+.hero-container {
+    padding: 80px 0 40px 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-title {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 8rem !important;
+    color: #E50914 !important;
+    line-height: 0.9;
+    margin-bottom: 20px !important;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+    text-align: center;
+}
+
+.hero-subtitle {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.6rem;
+    color: #ffffff;
+    font-weight: 400;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+/* High-Impact Search Bar */
+.stTextInput {
+    width: 100% !important;
+    max-width: 800px !important;
+    margin: 0 auto !important;
+}
+
+.stTextInput label {
+    width: 100% !important;
+    text-align: center !important;
+    color: #e5e5e5 !important;
+    font-weight: 700 !important;
+    letter-spacing: 1px;
+    margin-bottom: 15px !important;
+}
+
+.stTextInput > div > div > input {
+    background-color: #333 !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 4px !important;
+    padding: 20px 25px !important;
+    font-size: 1.2rem !important;
+    text-align: center !important;
+}
+
+/* Card Styling */
+.movie-card {
+    background-color: #181818;
+    border-radius: 4px;
+    padding: 40px;
+    margin: 40px 0;
+    border-left: 8px solid #E50914;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    text-align: left;
+}
+
+/* Metric Styles */
+.metric-label { 
+    color: #808080; 
+    font-size: 0.85rem; 
+    font-weight: 700; 
+    text-transform: uppercase; 
+    letter-spacing: 1px; 
+}
+
+.metric-value { 
+    color: #e5e5e5; 
+    font-weight: 400; 
+    font-size: 1.1rem; 
+}
+
+.match-score { 
+    color: #46d369; 
+    font-weight: 700; 
+    font-size: 1.3rem; 
+}
+
+/* General cleanup */
+div[data-testid="stStatusWidget"] { 
+    display: none; 
+}
+
+.stDivider { 
+    border-bottom: 1px solid #333; 
+}
